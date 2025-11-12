@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PrimeCare Classic</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <!-- Header (full width) -->
+    <header class="header">
+      <div class="logo">💙 PrimeCare</div>
+      <nav class="nav">
+        <a href="#home" class="active">Etusivu</a>
+        <a href="#about">Tietoa</a>
+        <a href="#services">Palvelut</a>
+        <a href="#contact">Yhteystiedot</a>
+        <a href="checkout.html" class="btn-primary">💊 Uusi resepti nyt</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero (80% centered content) -->
+      <section id="home" class="hero fade-in">
+        <h1>Reseptin uusiminen helposti ja turvallisesti verkossa</h1>
+        <p>
+          PrimeCare tarjoaa nopean ja edullisen tavan uusia reseptisi verkossa.
+          Tunnistaudu suomalaisilla pankkitunnuksilla ja saat reseptin nopeasti käyttöön.
+        </p>
+        <button
+          class="cta"
+          onclick="location.href='checkout.html?service=Reseptin%20uusiminen&price=12'"
+        >
+          💊 Uusi resepti nyt
+        </button>
+      </section>
+
+      <!-- ======= Doctor + Info Unified Card ======= -->
+<section class="about-wrapper">
+  <div class="about-card">
+    <div class="about-grid">
+      <!-- Doctor image -->
+      <div class="about-img">
+        <img src="doctor.png" alt="PrimeCare Doctor" />
+      </div>
+
+      <!-- Info side -->
+      <div class="about-text">
+        <h2>💙 Tietoa PrimeCaresta</h2>
+        <p>
+          PrimeCare on aina tukenasi – nopea ja luotettava palvelu reseptin uusimiseen
+          sekä etälääkärin vastaanottoon.
+        </p>
+        <p>
+          Tunnistaudu turvallisesti ja hoida terveysasiasi helposti muutamassa minuutissa
+          – missä ja milloin vain.
+        </p>
+        <p class="highlight">
+          Luotettava suomalainen palvelu, joka pitää huolta hyvinvoinnistasi.
+        </p>
+
+        <div class="offer">
+          🎁 −10% ensimmäisestä tilauksesta, kun rekisteröidyt
+        </div>
+
+        <div class="buttons">
+          <a href="#services" class="outline-btn">Lue lisää</a>
+          <button
+            class="danger-btn"
+            onclick="location.href='checkout.html?service=Reseptin%20uusiminen&price=12'"
+          >
+            Uusi resepti nyt
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- Services: SINGLE big card that contains 3 mini-cards (80% centered) -->
+      <section id="services" class="services-wrapper fade-in">
+        <div class="services-card">
+          <h2 class="services-title">Palvelumme</h2>
+
+          <div class="services-grid">
+            <!-- 1 -->
+            <div class="service-item">
+              <h3>💊 Uusi resepti nyt</h3>
+              <p class="price">10 €</p>
+              <ul class="ticks">
+                <li>Arkipäivän loppuun asti</li>
+                <li>Julkisen tai yksityisen lääkärin resepti</li>
+              </ul>
+              <button class="btn-red">VALITSE</button>
+            </div>
+
+            <!-- 2 -->
+            <div class="service-item">
+              <h3>🩺 Lääkärin etävastaanotto</h3>
+              <p class="price">43 €</p>
+              <p class="note">(68 euroa ilman Kela-korvausta)</p>
+              <ul class="ticks">
+                <li>Sairauslomatodistus</li>
+                <li>Uusi lääkemääräyspyyntö</li>
+                <li>Hoidon määrittäminen</li>
+              </ul>
+              <button class="btn-red">VALITSE</button>
+            </div>
+
+            <!-- 3 -->
+            <div class="service-item">
+              <h3>ℹ️ Tärkeää tietoa</h3>
+              <p class="info-text">
+                PrimeCare ei uusi antibioottien, huumausaineiden, unilääkkeiden,
+                rauhoittavien tai vahvojen kipulääkkeiden reseptejä. Näiden pyyntöjä
+                ei käsitellä eikä maksua palauteta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA (80% centered) -->
+      <section class="cta-section fade-in">
+        <h2>Aloita reseptin uusiminen jo tänään</h2>
+        <p>
+          Nopeasti, turvallisesti ja helposti — PrimeCare auttaa sinua uusimaan reseptisi missä ja milloin vain.
+        </p>
+        <button
+          class="cta-white"
+          onclick="location.href='checkout.html?service=Reseptin%20uusiminen&price=12'"
+        >
+          💊 UUSI RESEPTI NYT
+        </button>
+      </section>
+    </main>
+
+    <!-- Compact Footer Card (full width background, centered box) -->
+    <footer class="footer-card" id="contact">
+      <div class="footer-box fade-in">
+        <div class="footer-header">💙 <span>PrimeCare</span></div>
+        <p class="footer-text">
+          Terveys on etusijalla – sinun hyvinvointisi on meille tärkeää.
+        </p>
+
+        <div class="footer-links">
+          <a href="mailto:info@primecare.fi">✉ info@primecare.fi</a>
+          <a href="tel:+358401234567">📞 +358 40 123 4567</a>
+          <a href="#terms">📘 Käyttöehdot</a>
+          <a href="#privacy">🔒 Tietosuoja</a>
+        </div>
+
+        <div class="footer-bottom">
+          © 2025 PrimeCare Oy — Kaikki oikeudet pidätetään.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
